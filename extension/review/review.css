@@ -1,0 +1,14 @@
+body { overflow: auto; background: var(--paper) }
+.bar { background: var(--dark); color: white; padding: 18px 5% }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 24px; font-weight: 650; letter-spacing: -.04em }
+.brand svg { color: var(--accent) }
+.review { width: min(720px,92%); margin: 36px auto 0; overflow-wrap: anywhere }
+.tools { flex-wrap: wrap }
+.tools select { padding: 10px; font: inherit; border: 1px solid var(--line); background: white; border-radius: 8px; max-width: 100% }
+.entry { border-radius: 14px; background: white; padding: 20px; border: 1px solid var(--line) }
+.entry:has(:checked) { border-color: #93b096 }
+.entry-title { margin: 16px 0 8px; font-weight: 650; font-size: 16px }
+.text { white-space: pre-wrap; max-height: 260px; overflow: auto; line-height: 1.65; user-select: text }
+.address { font-size: 12px; margin-top: 10px }
+.send-area { position: sticky; bottom: 0; background: var(--paper); padding: 16px 0; border-top: 1px solid var(--line); gap: 12px; font-size: 13px }
+.send-area .row { justify-content: flex-end; flex-wrap: wrap }

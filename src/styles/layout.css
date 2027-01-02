@@ -1,0 +1,98 @@
+.workspace { width: 100%; height: 100vh; height: 100dvh; display: flex }
+.sidebar, .main, .sources-panel { display: flex; flex-direction: column; min-width: 0 }
+.sidebar {
+  width: clamp(232px,19vw,292px);
+  flex: none;
+  background: var(--dark);
+  padding: 0 16px;
+  color: #f6faf5;
+  --muted: #a8bbb2;
+  --wash: #ffffff14;
+}
+.sidebar > .row { padding: 0 3px 0 9px; height: 86px; flex: none }
+.brand { display: flex; align-items: center; gap: 11px; font-size: 26px; font-weight: 680; letter-spacing: -.055em }
+.brand svg { color: var(--accent); width: 31px }
+.new {
+  color: #1b3423;
+  background: var(--accent);
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: 650;
+  margin: 5px 3px;
+}
+.new:not(:disabled):hover { background: #e4f8af }
+.scroll-sidebar { overflow-y: auto; flex: 1 }
+.sidebar-label {
+  margin: 31px 4px 12px 11px;
+  color: var(--muted);
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+.sidebar-label.row { margin-top: 26px; margin-bottom: 6px }
+.nav-item { display: flex; border-radius: 9px; align-items: center; padding: 2px 4px; margin: 2px 0 }
+.nav-item > button:first-child {
+  padding: 10px 6px;
+  flex: 1;
+  justify-content: flex-start;
+  min-width: 0;
+  font-weight: 500;
+  gap: 11px;
+}
+.nav-item.selected { background: #ffffff1a }
+.nav-item.selected svg { color: var(--accent) }
+.nav-item .icon svg { color: #d4ded6 }
+.nav-item:not(.selected):hover { background: var(--wash) }
+.nav-item button:not(.icon):hover { background: transparent }
+.nav-hint { color: var(--muted); font-size: 13px; padding: 3px 11px }
+.sidebar-footer { margin: auto 4px 0; padding: 14px 0 20px; border-top: 1px solid #ffffff1f; color: #c7d5ce; font-size: 13px }
+.sidebar-footer > * { width: 100%; padding: 10px 8px; justify-content: flex-start; gap: 12px }
+.sidebar-footer > button { font-weight: 450 }
+.dot { width: 7px; height: 7px; background: var(--accent); border-radius: 50%; margin-left: auto }
+
+.main { flex: 1; background: var(--paper) }
+.topbar {
+  height: var(--bar);
+  padding: 0 clamp(18px,2.3vw,40px);
+  flex: none;
+  border-bottom: 1px solid var(--line);
+  gap: 13px;
+}
+.topbar .tab { height: 100%; border-radius: 0; color: var(--muted); position: relative; padding: 0 5px }
+.tab[aria-pressed=true] { color: var(--ink); font-weight: 650 }
+.tab[aria-pressed=true]::after {
+  content: ''; position: absolute; height: 2px; background: var(--ink); bottom: -1px; left: 0; right: 0;
+}
+.share { padding: 7px 12px; border: 1px solid #dce0d9; background: white; font-size: 13px }
+.share svg.lucide { width: 15px }
+.topbar .icon { color: #44534d }
+
+.sources-panel {
+  width: clamp(295px,23.6vw,384px);
+  flex: none;
+  border-left: 1px solid var(--line);
+  padding: 0 21px;
+}
+.sources-title { height: var(--bar); font-size: 17px; font-weight: 650; flex: none; letter-spacing: -.025em; gap: 8px }
+.count { background: #edf0eb; color: #55635d; padding: 2px 7px; border-radius: 6px; font-size: 12px; font-weight: 600 }
+.search { position: relative; color: var(--muted); flex: none }
+.search > svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%) }
+.search input[type] { padding: 9px 12px 9px 37px; background: #f8f9f6; font-size: 13px; margin: 0; border-color: var(--line) }
+.sources-list { margin: 13px -12px 0; padding: 0 4px 30px; overflow-y: auto; flex: 1 }
+.sources-panel .segmented { margin-top: 12px; font-size: 11px }
+.source-row {
+  display: flex;
+  width: 100%;
+  gap: 12px;
+  text-align: left;
+  padding: 14px 8px;
+  position: relative;
+}
+.source-row + .source-row::before { content: ''; position: absolute; left: 8px; right: 8px; top: 0; height: 1px; background: #eef0eb }
+.source-row.excluded { opacity: .63 }
+.source-label { flex: 1; font-weight: 570; min-width: 0; font-size: 13.5px; letter-spacing: -.015em }
+.source-label .sub { font-size: 12px; font-weight: 430; color: var(--muted); gap: 7px; margin-top: 3px; letter-spacing: 0 }
+.source-label .sub span:first-child { text-transform: capitalize }
+.source-label i { width: 3px; height: 3px; border-radius: 50%; background: #8b9790; flex: none }
+.note-icon { display: grid; place-items: center; background: #e6efdd; color: #396045; width: 27px; height: 29px; border-radius: 6px }

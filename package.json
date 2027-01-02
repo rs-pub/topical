@@ -1,0 +1,45 @@
+{
+  "name": "topical",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite --configLoader native",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build --configLoader native",
+    "test": "node --test --test-isolation=none \"src/**/tests/*.test.ts\" \"server/**/tests/*.test.ts\"",
+    "start": "node server/index.ts",
+    "model": "node server/model/download.ts",
+    "predev": "vite build --configLoader native",
+    "smoke": "node tests/browser.ts",
+    "extension": "npm run check && vite build --config extension/vite.config.ts --configLoader native",
+    "smoke:capture": "node tests/capture.ts",
+    "smoke:author": "node tests/author.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.2",
+    "@fontsource-variable/source-serif-4": "^6.0.3",
+    "fflate": "^0.8.4",
+    "lucide-react": "^1.97.0",
+    "node-llama-cpp": "^3.22.5",
+    "papaparse": "^5.7.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^24.19.5",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

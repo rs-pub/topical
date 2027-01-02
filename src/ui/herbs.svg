@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 316 180" fill="none">
+  <defs>
+    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".72" fill="#193a30"/>
+    </pattern>
+    <path id="spark" d="M0-12 Q1-1 9 0 Q1 1 0 12 Q-1 1-9 0 Q-1-1 0-12" fill="#193a30"/>
+    <g id="leaf" stroke="#193a30" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 0C-21-3-28-23-19-39Q-13-51 0-60C15-50 23-35 21-20Q19-4 0 0Z"/>
+      <path d="M0-1V-49M0-14L-13-26M0-25L13-36M0-33L-9-42" fill="none" stroke-width="1.9"/>
+    </g>
+  </defs>
+  <circle cx="157" cy="90" r="82" fill="#e4f1b3"/>
+  <circle cx="157" cy="90" r="82" fill="url(#dots)" opacity=".14"/>
+  <use href="#spark" x="79" y="32"/>
+  <use href="#spark" transform="translate(221 26) scale(.75)"/>
+  <use href="#spark" transform="translate(251 82) scale(.55)"/>
+  <ellipse cx="151" cy="163" rx="76" ry="6" fill="#284439" opacity=".2"/>
+  <g stroke="#193a30" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M154 115Q159 76 146 46M147 110Q139 76 116 66M158 109Q166 73 190 60M160 107Q176 88 194 88" stroke-width="4"/>
+    <use href="#leaf" transform="translate(149 59) rotate(-23) scale(.89)" fill="#7fb48c"/>
+    <use href="#leaf" transform="translate(134 79) rotate(-66) scale(.96)" fill="#a9d36d"/>
+    <use href="#leaf" transform="translate(174 78) rotate(34) scale(1.07)" fill="#5a9e71"/>
+    <use href="#leaf" transform="translate(158 91) rotate(4) scale(.75)" fill="#d2e985"/>
+    <use href="#leaf" transform="translate(178 96) rotate(75) scale(.87)" fill="#a9d36d"/>
+    <use href="#leaf" transform="translate(135 100) rotate(-82) scale(.63)" fill="#5a9e71"/>
+    <g stroke-width="2.8">
+      <path d="M113 110H200L191 154Q190 161 183 161H130Q123 161 122 154Z" fill="#ec9b65"/>
+      <path d="M114 113L123 155Q124 160 131 160H152Q139 144 139 113Z" fill="url(#dots)" stroke="none"/>
+      <path d="M115 112L116 120Q155 126 197 122L199 112Z" fill="#193a30"/>
+      <rect x="106" y="100" width="101" height="16" rx="4" fill="#ffd097"/>
+      <path d="M184 130L180 150" stroke="#fff6c8" stroke-width="4"/>
+      <path d="M119 108H132M138 108H141"/>
+      <path d="M68 161H239M248 161H255"/>
+    </g>
+  </g>
+</svg>

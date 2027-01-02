@@ -1,0 +1,79 @@
+.start {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  overflow: auto;
+}
+.start-bar, .review-bar {
+  padding: 0 4vw; min-height: var(--bar); background: var(--dark);
+  color: white; font-size: 14px; --wash: #ffffff18;
+}
+.start-bar button, .review-bar button { padding: 8px; color: var(--accent) }
+.start-body { width: min(94%, 680px); text-align: center; margin: auto; padding: 28px 0 7vh }
+.art svg { width: 198px; max-height: 16vh }
+.start .heading { font-size: clamp(34px, 4vw, 46px); margin-top: 12px }
+.start form {
+  text-align: left;
+  width: min(96%, 540px);
+  margin: 0 auto;
+  background: white;
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 30px #18352009;
+  border-radius: 18px;
+  padding: 24px;
+}
+.start .primary { width: 100%; padding: 12px; font-size: 15px }
+.start form input:not([type=file]) { font-size: 16px }
+.review-bar { gap: 24px; padding-inline: 24px }
+.review-bar input[aria-label] {
+  flex: 1; width: 0; margin: 0; padding: 7px 10px; color: white;
+  background: #ffffff0a; border-color: #ffffff33;
+}
+.review-bar input[aria-label]:focus { border-color: var(--accent) }
+.review .preview { display: flex }
+.review .preview .sources-panel { width: clamp(330px,29vw,450px) }
+.review .scope-content { padding-top: clamp(22px, 5vh, 60px) }
+.scope .facet-tabs { flex-wrap: wrap; gap: 3px }
+.facet-tabs button { padding-inline: 10px; gap: 5px }
+.filter-dot { height: 6px; width: 6px; background: var(--green); border-radius: 50% }
+.review .scope-foot { padding-inline: max(6%, (100% - 700px) / 2) }
+.scope-foot { flex: none }
+.rule-options label { min-width: 0 }
+.rule-options .ellipsis { min-width: 0 }
+.rule-options .muted { flex: none }
+.source-label .sub span:first-child:only-child { text-transform: none; text-overflow: ellipsis; white-space: nowrap; overflow: hidden }
+@media(max-width:1000px){
+  .review .preview:not(.open) { display: none }
+  .review .preview .sources-panel { width: min(89%,380px) }
+}
+@media(max-width:600px){
+  .review-bar { gap: 6px; padding-inline: 12px; font-size: 13px }
+  .review-bar .brand { display: none }
+  .review-bar button { gap: 4px; padding: 6px }
+  .start form { padding: 16px }
+  .start-bar .brand { font-size: 21px; gap: 6px }
+  .start-bar button { font-size: 12px }
+  .start-body { padding-bottom: 28px }
+  .review .scope-foot { padding-inline: 12px }
+  .review .heading { font-size: 29px }
+  .scope-foot .primary svg { display: none }
+}
+.rules { display: grid; gap: 16px; grid-template-columns: minmax(0,1fr) }
+.rule .search input { padding-left: 36px; font-size: 13px }
+.scope-count:disabled { opacity: 1; text-decoration: none }
+.links { font-size: 13px }
+.link-list { margin-top: 8px; max-height: 22vh; overflow-y: auto }
+.link-list > .row { border-top: 1px solid var(--line) }
+.link-list .row button {
+  min-width: 0; display: grid; gap: 2px; flex: 1; padding: 8px;
+  text-align: left; grid-template-columns: minmax(0,1fr);
+}
+.link-list .row button span:first-child { overflow-wrap: anywhere }
+.link-list a { padding: 6px }
+@media(min-width:1001px){
+  .review .rules { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .review .rule { display: flex; flex-direction: column }
+  .review .rule-options { max-height: clamp(155px,29vh,360px); margin-left: 0; flex: 1 0 auto }
+  .review .rule-total { margin-top: auto }
+}

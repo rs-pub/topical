@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Topical Capture",
+  "description": "Review a selection, article or loaded Reddit discussion before adding it to Topical.",
+  "version": "0.1.0",
+  "icons": { "128": "topical.png" },
+  "permissions": ["activeTab", "scripting"],
+  "externally_connectable": { "matches": ["http://127.0.0.1/*"] },
+  "action": { "default_title": "Review this page in Topical" },
+  "background": { "service_worker": "worker.js", "type": "module" }
+}

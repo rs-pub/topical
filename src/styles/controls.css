@@ -1,0 +1,44 @@
+dialog {
+  width: min(92%, 500px); max-height: 90dvh; border: 0; border-radius: 18px;
+  padding: 0; color: var(--ink); box-shadow: 0 14px 80px #0b231b20; overflow: hidden auto;
+}
+dialog.wide { width: min(92%, 640px) }
+dialog::backdrop { background: #112b2355 }
+.modal-inside { padding: 23px 26px 26px; overflow-wrap: anywhere }
+.modal-title { font-size: 21px; font-weight: 650; letter-spacing: -.035em; margin-bottom: 22px }
+label { font-weight: 560; font-size: 14px }
+input:not([type=radio],[type=checkbox]), form textarea {
+  width: 100%; display: block; margin-top: 7px; padding: 10px 12px; border-radius: 9px;
+  border: 1px solid #d5dbd2; outline: 0; color: var(--ink); font-weight: 400;
+}
+input:not([type=radio],[type=checkbox]):focus, form textarea:focus { border-color: var(--green) }
+form textarea { resize: vertical }
+input[type=checkbox], input[type=radio] { margin: 0; width: 16px; height: 16px; accent-color: var(--green); cursor: pointer; flex: none }
+.check { display: flex; gap: 10px; align-items: center }
+.actions { display: flex; justify-content: flex-end; gap: 8px }
+.segmented { padding: 4px; display: flex; background: var(--wash); border-radius: 10px; font-size: 13px }
+.segmented button { flex: 1; padding: 7px 5px; font-weight: 550; color: var(--muted) }
+.segmented button[aria-pressed=true] { background: white; color: var(--ink); box-shadow: 0 1px 4px #0001 }
+.drop { display: grid; justify-items: center; text-align: center; padding: 26px 8px; border: 1px dashed #96ac93; border-radius: 12px; gap: 10px; background: #f7faf2; position: relative }
+.drop input[type=file] { position: absolute; opacity: 0; inset: 0; cursor: pointer }
+.drop:focus-within { outline: 2px solid var(--green) }
+.source-text { white-space: pre-wrap; font-size: 15px; line-height: 1.65 }
+mark { background: #e0efb2; color: inherit }
+
+.scope { display: flex; flex-direction: column; flex: 1; min-height: 0 }
+.scope-content { overflow: auto; padding: 34px 6%; flex: 1 }
+.scope-content > * { width: min(100%,700px); margin: 0 auto }
+.rule { padding: 18px; border: 1px solid var(--line); color: #6b756c; background: #fafaf7; border-radius: 14px }
+.rule.active { background: white; color: var(--ink); border-color: #729377 }
+.rule > label { font-weight: 650 }
+.rule > .muted { margin: 3px 0 14px 26px; font-size: 13px }
+.rule-options { margin: 6px 0 12px 24px; overflow-y: auto; max-height: min(200px,25vh) }
+.rule-options label { font-weight: 460; padding: 6px 0 }
+.rule:not(.active) .rule-options label { cursor: default }
+.rule-options .muted { margin-left: auto; font-size: 13px; padding: 0 6px }
+.rule-total { border-top: 1px solid var(--line); padding-top: 11px; font-size: 13px; font-weight: 560 }
+.scope-foot { padding: 16px 6%; border-top: 1px solid var(--line); gap: 16px }
+.scope-foot .link { margin-right: auto }
+.word-limit input[type=number]:not([type=radio],[type=checkbox]) { width: 100px; padding: 6px 10px; margin: 0 }
+.notices { border-top: 1px solid var(--line); padding-top: 10px; max-height: 90px; overflow-y: auto; font-size: 11px; white-space: pre-line; color: var(--muted) }
+.destination { display: block; margin-top: 7px; padding: 10px; width: 100%; font: inherit; font-weight: 400; color: inherit; background: white; border: 1px solid var(--line); border-radius: 8px }
