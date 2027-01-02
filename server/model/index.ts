@@ -2,8 +2,11 @@ import { availableParallelism } from 'node:os'
 import type { LlamaModel } from 'node-llama-cpp'
 import { citationGrammar, citedAnswer } from './citations.ts'
 import { available, modelPath } from './weights.ts'
+import { modelGpu } from './config.ts'
 
 export { available }
+
+const gpu = modelGpu(process.env.TOPICAL_GPU)
 
 const instructions = `Use the single best excerpt to directly answer the last question in 1–2 short sentences.
 For an overview, summarize up to three excerpts on separate lines. Add no extra advice.
@@ -17,7 +20,7 @@ let busy = false
 async function loadModel(loadSignal: AbortSignal) {
   const { getLlama } = await import('node-llama-cpp')
   const llama = await getLlama({
-    gpu: false,
+    gpu,
     build: 'never',
     skipDownload: true,
     maxThreads: Math.min(availableParallelism(), 6),

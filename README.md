@@ -23,7 +23,7 @@ npm start
 
 Open [Topical on localhost](http://127.0.0.1:3000). No API key or subscription is required. The server listens on loopback by default. Keep it private. There is no authentication or multi-user isolation.
 
-- **Local AI** generates cited answers on the server CPU. The optional `npm run model` step downloads a checksum-verified 1.12 GB Qwen2.5 1.5B Instruct model from Hugging Face into `models/`. Allow 2–3 GB of free memory. See [model details](server/model/README.md).
+- **Local AI** generates cited answers on the server CPU by default. For Vulkan acceleration run `TOPICAL_GPU=vulkan npm start`. The optional `npm run model` step downloads a checksum-verified 1.12 GB Qwen2.5 1.5B Instruct model from Hugging Face into `models/`. Allow 2–3 GB of free memory. See [model details](server/model/README.md).
 - **Excerpts** returns matching passages immediately. Skip the model download to use this mode alone. You can also open the built `dist/index.html` directly in a browser that allows local files. Direct file mode supports imports, curation and sharing. Start the server for live Reddit requests and generative answers.
 
 ## Start with a link

@@ -58,7 +58,7 @@ These choices can evolve. Preserve their observable behavior and the boundaries 
 | Scope and preview | [src/library/scope.ts](../src/library/scope.ts) and [src/ui/Scope.tsx](../src/ui/Scope.tsx) | Evaluate one active list per category, predict both choices and show exclusion reasons |
 | Collection updates | [src/library/collections.ts](../src/library/collections.ts) and [src/library/storage.ts](../src/library/storage.ts) | Merge IDs, replace successful feed listings and prevent stale tabs from overwriting IndexedDB |
 | Questions and citations | [src/retrieval](../src/retrieval) and [src/chat](../src/chat) | Rank passages from included sources, preserve excerpts and open the cited text |
-| Model behavior | [server/api.ts](../server/api.ts) and [server/model](../server/model) | Bound requests, run local CPU inference and validate generated citation references |
+| Model behavior | [server/api.ts](../server/api.ts) and [server/model](../server/model) | Bound requests, run local CPU or GPU inference and validate generated citation references |
 | Reader files | [src/library/share.ts](../src/library/share.ts) and [src/sources/reader.ts](../src/sources/reader.ts) | Serialize an approved snapshot and validate imported data without executing the reader |
 | Application wiring | [src/App.tsx](../src/App.tsx), [src/ui](../src/ui) and [src/styles](../src/styles) | Coordinate workspace state, screens, controls and responsive layout |
 
