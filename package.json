@@ -11,7 +11,7 @@
     "check": "tsc --noEmit",
     "build": "npm run check && vite build --configLoader native",
     "test": "node --test --test-isolation=none \"src/**/tests/*.test.ts\" \"server/**/tests/*.test.ts\"",
-    "start": "node --env-file-if-exists=.env server/index.ts",
+    "start": "LD_LIBRARY_PATH=\"$HOME/.local/share/topical/cuda13/nvidia/cu13/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}\" node --env-file-if-exists=.env server/index.ts",
     "model": "node server/model/download.ts",
     "predev": "vite build --configLoader native",
     "smoke": "node tests/browser.ts",
